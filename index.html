@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anass Ouzaouit, research portfolio</title>
+<meta name="description" content="Research portfolio of Anass Ouzaouit for the PhD position on multi-agent systems for human-building coordination.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#profile">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <h1>Anass Ouzaouit</h1>
+    <p class="lead">Research portfolio for the PhD position <em>Multi-Agent Systems for Human-Building Coordination</em>.</p>
+    <p class="contact">
+      <a href="mailto:contact.me.vnvss@gmail.com">contact.me.vnvss@gmail.com</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://github.com/anVSS1">github.com/anVSS1</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://www.linkedin.com/in/anass-ouzaouit/">linkedin.com/in/anass-ouzaouit</a>
+    </p>
+    <nav aria-label="Sections">
+      <a href="#profile">Profile</a>
+      <a href="#motivation">Motivation</a>
+      <a href="#skills">Technical skills</a>
+      <a href="#fit">Experience and fit</a>
+      <a href="#work">Selected work and code</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="profile">
+  <h2>Profile</h2>
+  <dl class="facts">
+    <dt>Master's degree</dt>
+    <dd>Master's Degree in Business Intelligence &amp; Big Data Analytics, Nov 2024 – Sep 2026, final grade 15.88/20</dd>
+    <dt>Discipline</dt>
+    <dd>Business intelligence, big data and machine learning. Taught in English and French.</dd>
+    <dt>University</dt>
+    <dd>Université Chouaïb Doukkali, El Jadida, Morocco</dd>
+    <dt>Thesis title</dt>
+    <dd><em>Cooperative Heterogeneous UAV-USV Swarm Path Planning for Maritime Search &amp; Rescue using Multi-Agent Proximal Policy Optimization (MAPPO)</em>. Supervised by Prof. Driss Abada. Written, presented and defended in English.</dd>
+    <dt>Earliest possible start</dt>
+    <dd>As soon as possible after an offer, once the visa and residence permit are arranged.</dd>
+  </dl>
+</section>
+
+<section id="motivation">
+  <h2>Motivation</h2>
+  <p>I want to do this PhD because it brings together three things I have already worked on: agents that learn to coordinate, LLM agents whose claims can be checked, and knowledge graphs that explain a recommendation.</p>
+  <p>In my Master's thesis, two scout drones, a spotter drone and two rescue boats learned with MAPPO to search together while each saw only part of the situation. I tested them against standard searches in simulation. Agents for comfort, air quality, light and energy in a building face a similar problem: each sees part of the building, and their actions affect the same people.</p>
+  <p>They also need what I built in PeerNet: each proposal should come with a reason a person can check, and a person should keep the final decision.</p>
+  <p>I have not worked on buildings before. I would start by learning building physics and simulation, and I would compare every agent with a simple rule-based controller on the same data.</p>
+</section>
+
+<section id="skills">
+  <h2>Technical skills</h2>
+  <div class="table-scroll">
+  <table>
+    <thead><tr><th scope="col">Language, framework, or tool</th><th scope="col">Past project</th><th scope="col">Evidence</th></tr></thead>
+    <tbody>
+      <tr><td data-label="Language, framework, or tool">Python</td><td data-label="Past project">Main language in all projects below: simulator, training, web back ends, data pipelines.</td><td data-label="Evidence"><a href="https://github.com/anVSS1">github.com/anVSS1</a></td></tr>
+      <tr><td data-label="Language, framework, or tool">PyTorch</td><td data-label="Past project">Trained the MAPPO policy in Poseidon-Swarm. Weight editing and LoRA experiment on Qwen2.5-1.5B-Instruct.</td><td data-label="Evidence"><a href="https://github.com/anVSS1/Weight_Space_Swedish">Weight_Space_Swedish</a> (Poseidon training code is private)</td></tr>
+      <tr><td data-label="Language, framework, or tool">MAPPO, multi-agent reinforcement learning</td><td data-label="Past project">Poseidon-Swarm: five agents of three types, centralised critic, decentralised execution, compared with two standard searches.</td><td data-label="Evidence"><a href="https://github.com/anVSS1/Poseidon-Swarm">Poseidon-Swarm</a>, <a href="https://huggingface.co/spaces/anVSS1/Poseidon-Swarm-Demo">online demo</a></td></tr>
+      <tr><td data-label="Language, framework, or tool">NumPy</td><td data-label="Past project">Batched Poseidon-Swarm simulator: lost radio messages, batteries, vehicle failures, one year of weather data, drift forecast.</td><td data-label="Evidence"><a href="https://github.com/anVSS1/Poseidon-Swarm">Poseidon-Swarm</a></td></tr>
+      <tr><td data-label="Language, framework, or tool">Hugging Face Transformers, PEFT/LoRA</td><td data-label="Past project">LoRA and weight editing on Qwen2.5-1.5B-Instruct. Fine-tuned XLM-RoBERTa on the 28 GoEmotions labels in EmoBot.</td><td data-label="Evidence"><a href="https://github.com/anVSS1/Weight_Space_Swedish">Weight_Space_Swedish</a>, <a href="https://github.com/anVSS1/EmoBot">EmoBot</a></td></tr>
+      <tr><td data-label="Language, framework, or tool">Local LLM servers (Ollama, vLLM)</td><td data-label="Past project">PeerNet 4 connects reviewer agents through the OpenAI-compatible API. Tested with a stand-in server so far; basic experience.</td><td data-label="Evidence"><a href="https://github.com/anVSS1/PeerNet">PeerNet</a></td></tr>
+      <tr><td data-label="Language, framework, or tool">Neo4j, Cypher, OWL (owlready2)</td><td data-label="Past project">Scientific Article Recommender: OWL ontology and Neo4j knowledge graph built from OpenAlex data.</td><td data-label="Evidence"><a href="https://github.com/anVSS1/Scientific-Article-Recommender">Scientific-Article-Recommender</a></td></tr>
+      <tr><td data-label="Language, framework, or tool">RDF, SPARQL</td><td data-label="Past project">Master's course Semantic Web of Objects. No project code yet.</td><td data-label="Evidence">Coursework only</td></tr>
+      <tr><td data-label="Language, framework, or tool">SciBERT, SPECTER, FAISS</td><td data-label="Past project">Semantic similarity in the recommender; search over scientific abstracts with five FAISS indexes.</td><td data-label="Evidence"><a href="https://github.com/anVSS1/Scientific-Article-Recommender">Recommender</a>, <a href="https://github.com/anVSS1/Scopus-Research-Chatbot">Scopus-Research-Chatbot</a></td></tr>
+      <tr><td data-label="Language, framework, or tool">YOLO11s, YOLOv8, OpenCV</td><td data-label="Past project">Person detection from drone images in Poseidon-Swarm. Water meter reading with YOLOv8 and a Keras digit classifier.</td><td data-label="Evidence"><a href="https://github.com/anVSS1/Poseidon-Swarm">Poseidon-Swarm</a>, <a href="https://github.com/anVSS1/jomjol-roi-yolo">jomjol-roi-yolo</a></td></tr>
+      <tr><td data-label="Language, framework, or tool">FastAPI, WebSockets, React</td><td data-label="Past project">Poseidon-Swarm control room: live missions, alerts, orders, replays, in English, French and Arabic.</td><td data-label="Evidence"><a href="https://github.com/anVSS1/Poseidon-Swarm">Poseidon-Swarm</a></td></tr>
+      <tr><td data-label="Language, framework, or tool">Flask, MongoDB</td><td data-label="Past project">PeerNet back end and data store.</td><td data-label="Evidence"><a href="https://github.com/anVSS1/PeerNet">PeerNet</a></td></tr>
+      <tr><td data-label="Language, framework, or tool">Git, automated tests</td><td data-label="Past project">Tagged releases of Poseidon-Swarm (thesis version 1, rebuild version 2) with 56 automated tests.</td><td data-label="Evidence"><a href="https://github.com/anVSS1/Poseidon-Swarm">Poseidon-Swarm</a></td></tr>
+      <tr><td data-label="Language, framework, or tool">Docker Compose</td><td data-label="Past project">Deployment files for PeerNet 4. Basic experience.</td><td data-label="Evidence"><a href="https://github.com/anVSS1/PeerNet">PeerNet</a></td></tr>
+      <tr><td data-label="Language, framework, or tool">Scikit-Learn, XGBoost, Prophet</td><td data-label="Past project">Demand forecasting and customer segmentation during my Procomtech internship; rating prediction and recommendation at Cognifyz.</td><td data-label="Evidence"><a href="https://github.com/anVSS1/PFA--Revealing-Insights-">PFA--Revealing-Insights-</a></td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section id="fit">
+  <h2>Experience and fit</h2>
+  <div class="table-scroll">
+  <table>
+    <thead><tr><th scope="col">Requirement or research activity</th><th scope="col">Experience and contribution</th><th scope="col">Evidence</th></tr></thead>
+    <tbody>
+      <tr><td data-label="Requirement or research activity">Reinforcement learning for coordinating agents under partial information</td><td data-label="Experience and contribution">My thesis: I formulated the problem, built the simulator and trained MAPPO. Median time to find, choppy sea: 5.8 minutes against 8.5 for a parallel sweep (simulated, one training run).</td><td data-label="Evidence"><a href="https://github.com/anVSS1/Poseidon-Swarm">Poseidon-Swarm</a></td></tr>
+      <tr><td data-label="Requirement or research activity">Agentic AI: agents that propose actions</td><td data-label="Experience and contribution">Designed and built PeerNet: two to seven LLM reviewer agents on local models assess a paper. Review quality has not yet been measured against human reviewers.</td><td data-label="Evidence"><a href="https://github.com/anVSS1/PeerNet">PeerNet</a></td></tr>
+      <tr><td data-label="Requirement or research activity">Traceable, explainable proposals</td><td data-label="Experience and contribution">PeerNet looks up every quote in the paper and marks missing ones. The recommender shows which method found each result. No work with formal XAI methods yet.</td><td data-label="Evidence"><a href="https://github.com/anVSS1/PeerNet">PeerNet</a>, <a href="https://github.com/anVSS1/Scientific-Article-Recommender">Recommender</a></td></tr>
+      <tr><td data-label="Requirement or research activity">Human in the loop: occupants and agents decide together</td><td data-label="Experience and contribution">In PeerNet a human supervisor makes the final decision, and a failed review is shown as failed, never given a made-up score.</td><td data-label="Evidence"><a href="https://github.com/anVSS1/PeerNet">PeerNet</a></td></tr>
+      <tr><td data-label="Requirement or research activity">Semantic knowledge graphs</td><td data-label="Experience and contribution">Designed an OWL ontology of papers, concepts, authors, institutions and users, loaded into Neo4j. RDF and SPARQL from Master's coursework.</td><td data-label="Evidence"><a href="https://github.com/anVSS1/Scientific-Article-Recommender">Recommender</a></td></tr>
+      <tr><td data-label="Requirement or research activity">Recommender system</td><td data-label="Experience and contribution">Combined Neo4j graph queries with SciBERT similarity. User profiles were simulated, so it was not evaluated with real users.</td><td data-label="Evidence"><a href="https://github.com/anVSS1/Scientific-Article-Recommender">Recommender</a></td></tr>
+      <tr><td data-label="Requirement or research activity">Physics-based simulation</td><td data-label="Experience and contribution">Poseidon-Swarm forecasts drift from wind, current and waves, corrected by observed movement. No experience with building energy or thermal simulation.</td><td data-label="Evidence"><a href="https://github.com/anVSS1/Poseidon-Swarm">Poseidon-Swarm</a></td></tr>
+      <tr><td data-label="Requirement or research activity">Predictive models</td><td data-label="Experience and contribution">Drift forecast 10 minutes ahead: 84.7 m error from weather alone, 65.4 m after tracking the person (simulated). Prophet demand forecasting during an internship.</td><td data-label="Evidence"><a href="https://github.com/anVSS1/Poseidon-Swarm">Poseidon-Swarm</a></td></tr>
+      <tr><td data-label="Requirement or research activity">Transformer-based models</td><td data-label="Experience and contribution">Fine-tuned XLM-RoBERTa for emotion labels. Compared targeted weight editing, prompting and LoRA on a 1.5-billion-parameter model.</td><td data-label="Evidence"><a href="https://github.com/anVSS1/EmoBot">EmoBot</a>, <a href="https://github.com/anVSS1/Weight_Space_Swedish">Weight_Space_Swedish</a></td></tr>
+      <tr><td data-label="Requirement or research activity">Designing experiments and evaluating results</td><td data-label="Experience and contribution">Weight-space study: five conditions, including a random edit of the same size as a control, on held-out prompts. One seed. Poseidon-Swarm compared against two baselines.</td><td data-label="Evidence"><a href="https://github.com/anVSS1/Weight_Space_Swedish">Weight_Space_Swedish</a></td></tr>
+      <tr><td data-label="Requirement or research activity">Software engineering and ML workflow</td><td data-label="Experience and contribution">Version control with tagged releases, 56 automated tests, model training, online demo on Hugging Face, Docker Compose files for PeerNet.</td><td data-label="Evidence"><a href="https://github.com/anVSS1/Poseidon-Swarm">Poseidon-Swarm</a>, <a href="https://huggingface.co/spaces/anVSS1/Poseidon-Swarm-Demo">demo</a></td></tr>
+      <tr><td data-label="Requirement or research activity">Graph neural networks</td><td data-label="Experience and contribution">No prior experience.</td><td data-label="Evidence">–</td></tr>
+      <tr><td data-label="Requirement or research activity">Physics-informed machine learning</td><td data-label="Experience and contribution">No prior experience.</td><td data-label="Evidence">–</td></tr>
+      <tr><td data-label="Requirement or research activity">Buildings, smart building automation, hardware-software integration</td><td data-label="Experience and contribution">No prior experience. I would start with building physics and simulation.</td><td data-label="Evidence">–</td></tr>
+      <tr><td data-label="Requirement or research activity">Excellent written and spoken English</td><td data-label="Experience and contribution">Thesis written, presented and defended in English. Master's taught in English and French.</td><td data-label="Evidence">–</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section id="work">
+  <h2>Selected work and code</h2>
+  <div class="table-scroll">
+  <table>
+    <thead><tr><th scope="col">Project or publication</th><th scope="col">Individual contribution</th><th scope="col">Link to work or code</th></tr></thead>
+    <tbody>
+      <tr><td data-label="Project or publication">Poseidon-Swarm: drones and boats searching for a person at sea (Master's thesis, then version 2), 2026</td><td data-label="Individual contribution">Solo work. Simulator, MAPPO training, drift forecast, YOLO11s detection, safety rules and control room. Trained models and training code are private.</td><td data-label="Link to work or code"><a href="https://github.com/anVSS1/Poseidon-Swarm">github.com/anVSS1/Poseidon-Swarm</a><br><a href="https://huggingface.co/spaces/anVSS1/Poseidon-Swarm-Demo">Online demo</a></td></tr>
+      <tr><td data-label="Project or publication">PeerNet++ 4.1: private paper review by LLM agents on local models, 2025–2026</td><td data-label="Individual contribution">I had the idea and designed and built the whole application. Two colleagues are credited in the repository.</td><td data-label="Link to work or code"><a href="https://github.com/anVSS1/PeerNet">github.com/anVSS1/PeerNet</a></td></tr>
+      <tr><td data-label="Project or publication">Scientific Article Recommender: OWL ontology and Neo4j knowledge graph, 2025–2026</td><td data-label="Individual contribution">Designed the ontology, built the OpenAlex pipeline into Neo4j, and combined graph queries with SciBERT similarity.</td><td data-label="Link to work or code"><a href="https://github.com/anVSS1/Scientific-Article-Recommender">github.com/anVSS1/Scientific-Article-Recommender</a></td></tr>
+      <tr><td data-label="Project or publication">Weight-space programming for Swedish language models: controlled experiment, 2026</td><td data-label="Individual contribution">Solo. Designed the five conditions, wrote the code, ran it and wrote the research note. Prompting and LoRA beat targeted editing.</td><td data-label="Link to work or code"><a href="https://github.com/anVSS1/Weight_Space_Swedish">github.com/anVSS1/Weight_Space_Swedish</a></td></tr>
+      <tr><td data-label="Project or publication">Scopus Research Chatbot: semantic search over scientific abstracts, 2025</td><td data-label="Individual contribution">Built natural-language search over five FAISS indexes of SPECTER embeddings, with a Gradio interface.</td><td data-label="Link to work or code"><a href="https://github.com/anVSS1/Scopus-Research-Chatbot">github.com/anVSS1/Scopus-Research-Chatbot</a></td></tr>
+      <tr><td data-label="Project or publication">Master's thesis manuscript (unpublished)</td><td data-label="Individual contribution">Written in English. Not public; available on request.</td><td data-label="Link to work or code">–</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p>All results above come from simulations or offline experiments, as stated in each project. I have no published papers.</p>
+</footer>
+</body>
+</html>
